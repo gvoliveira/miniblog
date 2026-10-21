@@ -4,17 +4,17 @@ date: 2026-10-02T10:00:00-03:00
 draft: false
 ---
 
-Olá! Seja bem-vindo ao meu canto na web.
+E aí, como que cês tão?
 
-Sou entusiasta de tecnologia e desenvolvimento de software, usando este espaço para registrar aprendizados, ideias e projetos pessoais.
+Sou entusiasta de tecnologia e desenvolvimento de software, usando este espaço para registrar aprendizados, ideias e projetos pessoais e outras coisas quaisquer.
 
 ---
 
 ###  Jogos & Entretenimento
 Nas horas vagas, sou fascinado por universos interativos e narrativas envolventes:
-* **Jogos:** Aprecio tanto jogos eletrônicos quanto jogos analógicos (board games e RPGs de mesa).
+* **Jogos:** Aprecio tanto jogos eletrônicos quanto jogos analógicos (board games e TCGs).
 * **Séries e Filmes:** Acompanho principalmente produções focadas em **ficção científica** e **suspense**.
-* **Leitura:** Leitor assíduo de ficção científica, distopias e tramas cheias de mistério.
+* **Leitura:** Deveria ler mais. Porém, mesmo lendo pouco as vezes passo algumas recomendações também.
 
 ---
 
