@@ -4,6 +4,7 @@ date: 2026-12-08T09:00:00-03:00
 draft: false
 tags: ["ia", "computação", "ficção científica", "asimov", "fundação"]
 categories: ["opinião", "indicação"]
+featuredImagePreview: "/preview.png"
 ---
  
 E aí pessoal, como que cês tão?
